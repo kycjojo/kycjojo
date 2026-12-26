@@ -40,11 +40,6 @@ fokus:
 web: "https://portojojoit.vercel.app"
 ```
 
-- **Data Engineering & Pipeline:** Membangun pipeline ingesti paralel (`ThreadPoolExecutor`, HTTP pooling), pengayaan data (*data enrichment*), agregasi ranking real-time, serta sinkronisasi webhook ke Google Sheets & SQLite.
-- **Competitive Programming:** Pemecahan masalah algoritmik, struktur data, dan optimasi kompleksitas waktu/memori menggunakan C & Python.
-- **High-Availability Worker:** Sistem otomatisasi 24/7 Active-Standby pada multi-device Android Termux dengan penanganan `409 Conflict` dan verifikasi lisensi **HMAC-SHA256**.
-- **Sistem & Jaringan (ITNSA):** Administrasi server Linux (Debian, Ubuntu), konfigurasi MikroTik/Cisco, dan otomatisasi Bash.
-
 ---
 
 ### Tech Stack & Keahlian
