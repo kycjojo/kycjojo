@@ -2,7 +2,7 @@
 
 <!-- HEADER BANNER GIF -->
 <a href="https://portojojoit.vercel.app">
-  <img src="./assets/banner.gif" width="100%" alt="Rochmad Djojo Oktabianto Banner" />
+  <img src="./assets/banner_ui.gif" width="100%" alt="Rochmad Djojo Oktabianto Banner" />
 </a>
 
 ## Rochmad Djojo Oktabianto
