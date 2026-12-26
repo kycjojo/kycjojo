@@ -1,7 +1,11 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,9,20&height=190&section=header&text=Rochmad%20Djojo%20Oktabianto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=D4%20Informatics%20PENS%20%E2%80%A2%20Mobile,%20Systems%20%26%20Automation&descSize=16&descAlignY=64&descAlign=50" width="100%" alt="Header Banner" />
+<!-- HEADER BANNER GIF -->
+<a href="https://portojojoit.vercel.app">
+  <img src="./assets/banner.gif" width="100%" alt="Rochmad Djojo Oktabianto Banner" />
+</a>
+
+## Rochmad Djojo Oktabianto
 
 <!-- TYPING ANIMATION -->
 <a href="https://portojojoit.vercel.app">
