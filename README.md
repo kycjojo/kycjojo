@@ -9,7 +9,7 @@
 
 <!-- TYPING ANIMATION -->
 <a href="https://portojojoit.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&height=40&lines=Data+Engineer+%26+Pipeline+Builder;D4+Teknik+Informatika+%40+PENS;Python,+SQL+%26+Parallel+ETL+Systems;Automation+Bot+%26+Termux+HA;React+Native+%26+Offline-First+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&height=40&lines=Data+Engineer+%26+Pipeline+Builder;D4+Teknik+Informatika+%40+PENS;Python,+SQL+%26+Parallel+ETL+Systems;Competitive+Programming+%26+Algorithms;Automation+Bot+%26+Termux+HA" alt="Typing SVG" />
 </a>
 
 <!-- SOCIAL BADGES -->
@@ -36,14 +36,14 @@ fokus:
   - "Data Pipeline, ETL & API Enrichment"
   - "SQL, SQLite WAL & Realtime Analytics"
   - "High-Availability Worker (Termux HA)"
-  - "Mobile Offline-First (React Native)"
+  - "Competitive Programming & Algorithms"
 web: "https://portojojoit.vercel.app"
 ```
 
 - **Data Engineering & Pipeline:** Membangun pipeline ingesti paralel (`ThreadPoolExecutor`, HTTP pooling), pengayaan data (*data enrichment*), agregasi ranking real-time, serta sinkronisasi webhook ke Google Sheets & SQLite.
+- **Competitive Programming:** Pemecahan masalah algoritmik, struktur data, dan optimasi kompleksitas waktu/memori menggunakan C & Python.
 - **High-Availability Worker:** Sistem otomatisasi 24/7 Active-Standby pada multi-device Android Termux dengan penanganan `409 Conflict` dan verifikasi lisensi **HMAC-SHA256**.
 - **Sistem & Jaringan (ITNSA):** Administrasi server Linux (Debian, Ubuntu), konfigurasi MikroTik/Cisco, dan otomatisasi Bash.
-- **Mobile Development:** Aplikasi Android offline-first dengan React Native, Expo, Zustand, dan SQLite WAL mode.
 
 ---
 
@@ -58,8 +58,11 @@ web: "https://portojojoit.vercel.app"
 **Sistem Operasi, Jaringan & Infra**  
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org) [![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)](https://debian.org) [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://ubuntu.com) [![MikroTik](https://img.shields.io/badge/MikroTik-29323C?style=flat-square&logo=mikrotik&logoColor=white)](https://mikrotik.com) [![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)](https://cisco.com) [![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=gnu-bash&logoColor=white)](https://termux.dev)
 
-**Mobile, Web & Computer Vision**  
-[![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactnative.dev) [![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)](https://expo.dev) [![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com) [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com) [![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://w3.org) [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://w3.org)
+**Competitive Programming**  
+[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language)) [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org) [![Algorithms](https://img.shields.io/badge/Algorithms-1E293B?style=flat-square&logoColor=white)](https://github.com/kycjojo/pemrograman) [![Data Structures](https://img.shields.io/badge/Data_Structures-0F172A?style=flat-square&logoColor=white)](https://github.com/kycjojo/pemrograman)
+
+**Web & Computer Vision**  
+[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com) [![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://w3.org) [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://w3.org)
 
 **Alat Kerja**  
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com) [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com) [![Android ADB](https://img.shields.io/badge/Android_ADB-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com)
